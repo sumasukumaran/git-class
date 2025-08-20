@@ -18,3 +18,16 @@ git add -A
 
 >command for adding all staged files to local repository
 git commit -m "commit messsage"
+
+>command for adding remote repository
+git remote add name remote_path
+
+>command  for listing all branches
+git branches
+
+>command for check the reository name
+git remote -v
+>command for push to remote repository
+git push -u remote_name branche
+>command for check commit detilas
+git logo
